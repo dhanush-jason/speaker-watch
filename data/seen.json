@@ -7,7 +7,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:20:25",
-   "last_seen": "2026-11-28T20:08:39",
+   "last_seen": "2026-11-29T10:14:14",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1627958212191070": {
@@ -17,17 +17,17 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:26:57",
-   "last_seen": "2026-11-28T20:08:39",
+   "last_seen": "2026-11-29T10:14:14",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1810623266658317": {
-   "title": "\u00a3450 \u00a3475 Monitor Audio Silver 100 7g speakers, with accessories. Coleraine, Coleraine, United Kingdom",
+   "title": "\u00a3430 \u00a3475 Monitor Audio Silver 100 7g speakers. Coleraine, Coleraine, United Kingdom",
    "url": "https://www.facebook.com/marketplace/item/1810623266658317/?ref=search&referral_code=null&referral_story_type=post&__tn__=!%3AD",
-   "price": "\u00a3450",
+   "price": "\u00a3430",
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-10T20:05:09",
-   "last_seen": "2026-11-28T20:08:39",
+   "last_seen": "2026-11-29T10:14:14",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1844790390007870": {
@@ -37,7 +37,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-11T10:00:05",
-   "last_seen": "2026-11-28T20:08:39",
+   "last_seen": "2026-11-29T10:14:14",
    "edition": "",
    "missed": 0
   },
@@ -197,7 +197,7 @@
   "facebook": {
    "fails": 0,
    "count": 4,
-   "last_ok": "2026-11-28T20:08:39"
+   "last_ok": "2026-11-29T10:14:14"
   },
   "gumtree": {
    "fails": 0,
