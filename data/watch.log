@@ -1,72 +1,3 @@
-2026-11-24 19:40:14  hifishark      1 matching listing(s)
-2026-11-24 19:40:16  done: 0 new, 14 total tracked → listings.html
-2026-11-24 19:41:52    hifishark      4 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100
-2026-11-24 19:42:20    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 1007g
-2026-11-24 19:42:49    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100 limited edition
-2026-11-24 19:43:17    hifishark      9 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 50
-2026-11-24 19:43:20  hifishark      2 matching listing(s)
-2026-11-24 19:43:22  done: 0 new, 14 total tracked → listings.html
-2026-11-24 19:43:22  ebay           skipped (no API key; HiFi Shark still covers eBay UK)
-2026-11-24 20:30:31    hifishark      4 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100
-2026-11-24 20:30:59    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 1007g
-2026-11-24 20:31:28    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100 limited edition
-2026-11-24 20:31:56    hifishark      9 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 50
-2026-11-24 20:31:59  hifishark      2 matching listing(s)
-2026-11-24 20:32:01  done: 0 new, 14 total tracked → listings.html
-2026-11-24 20:32:01  ebay           skipped (no API key; HiFi Shark still covers eBay UK)
-2026-11-24 20:55:51  done: 0 new, 14 total tracked → listings.html
-2026-11-24 20:55:51  ebay           FAILED (1 in a row): HTTP Error 401: Unauthorized
-2026-11-24 20:56:48  done: 0 new, 14 total tracked → listings.html
-2026-11-24 20:56:48  ebay           FAILED (2 in a row): eBay sign-in: HTTP 401 {"error":"invalid_client","error_description":"client authentication failed"}
-2026-11-24 21:00:44  ebay           FAILED (3 in a row): eBay sign-in: HTTP 401 {"error":"invalid_client","error_description":"client authentication failed"}
-2026-11-24 21:00:45  done: 0 new, 14 total tracked → listings.html
-2026-11-24 21:25:34    hifishark      4 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100
-2026-11-24 21:26:04    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 1007g
-2026-11-24 21:26:34    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100 limited edition
-2026-11-24 21:27:03    hifishark      9 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 50
-2026-11-24 21:27:06  hifishark      1 matching listing(s)
-2026-11-24 21:27:08  done: 0 new, 14 total tracked → listings.html
-2026-11-24 21:27:08  ebay           FAILED (4 in a row): eBay sign-in: HTTP 401 {"error":"invalid_client","error_description":"client authentication failed"}
-2026-11-24 22:02:28    gumtree        1 link(s) mentioning Silver 100  https://www.gumtree.com/search?q=monitor audio silver 100
-2026-11-24 22:02:37    gumtree        0 link(s) mentioning Silver 100  https://www.gumtree.com/search?q=monitor audio silver 1007g
-2026-11-24 22:02:46    gumtree        0 link(s) mentioning Silver 100  https://www.gumtree.com/search?q=monitor audio silver 100 limited edition
-2026-11-24 22:02:55    gumtree        0 link(s) mentioning Silver 100  https://www.gumtree.com/search?q=monitor audio silver 50
-2026-11-24 22:02:58  gumtree        0 matching listing(s)
-2026-11-24 22:03:06    preloved       0 link(s) mentioning Silver 100  https://www.preloved.co.uk/search?keyword=monitor audio silver 100
-2026-11-24 22:03:14    preloved       0 link(s) mentioning Silver 100  https://www.preloved.co.uk/search?keyword=monitor audio silver 1007g
-2026-11-24 22:03:22    preloved       0 link(s) mentioning Silver 100  https://www.preloved.co.uk/search?keyword=monitor audio silver 100 limited edition
-2026-11-24 22:03:31    preloved       0 link(s) mentioning Silver 100  https://www.preloved.co.uk/search?keyword=monitor audio silver 50
-2026-11-24 22:03:34  preloved       0 matching listing(s)
-2026-11-24 22:03:43    vinted         0 link(s) mentioning Silver 100  https://www.vinted.co.uk/catalog?search_text=monitor audio silver 100
-2026-11-24 22:03:53    vinted         0 link(s) mentioning Silver 100  https://www.vinted.co.uk/catalog?search_text=monitor audio silver 1007g
-2026-11-24 22:04:02    vinted         0 link(s) mentioning Silver 100  https://www.vinted.co.uk/catalog?search_text=monitor audio silver 100 limited edition
-2026-11-24 22:04:12    vinted         0 link(s) mentioning Silver 100  https://www.vinted.co.uk/catalog?search_text=monitor audio silver 50
-2026-11-24 22:04:15  vinted         0 matching listing(s)
-2026-11-24 22:04:24    cashconverters   1 link(s) mentioning Silver 100  https://www.cashconverters.co.uk/search-results?query=monitor audio silver 100
-2026-11-24 22:04:33    cashconverters   0 link(s) mentioning Silver 100  https://www.cashconverters.co.uk/search-results?query=monitor audio silver 1007g
-2026-11-24 22:04:42    cashconverters   0 link(s) mentioning Silver 100  https://www.cashconverters.co.uk/search-results?query=monitor audio silver 100 limited edition
-2026-11-24 22:04:52    cashconverters   1 link(s) mentioning Silver 100  https://www.cashconverters.co.uk/search-results?query=monitor audio silver 50
-2026-11-24 22:04:55  cashconverters 1 matching listing(s)
-2026-11-24 22:05:06    shpock         0 link(s) mentioning Silver 100  https://www.shpock.com/en-gb/results?q=monitor audio silver 100
-2026-11-24 22:05:18    shpock         0 link(s) mentioning Silver 100  https://www.shpock.com/en-gb/results?q=monitor audio silver 1007g
-2026-11-24 22:05:29    shpock         0 link(s) mentioning Silver 100  https://www.shpock.com/en-gb/results?q=monitor audio silver 100 limited edition
-2026-11-24 22:05:41    shpock         0 link(s) mentioning Silver 100  https://www.shpock.com/en-gb/results?q=monitor audio silver 50
-2026-11-24 22:05:44  shpock         0 matching listing(s)
-2026-11-24 22:05:53    richersounds_le unavailable  https://www.richersounds.com/monitor-audio-silver-100-7g-le-carbon-black-metallic/
-2026-11-24 22:06:01    richersounds_le unavailable  https://www.richersounds.com/monitor-audio-silver-100-7g-le-carbon-black-metallic-in-store-clearance/
-2026-11-24 22:06:01  richersounds_le 0 matching listing(s)
-2026-11-24 22:06:12    richersounds   7 link(s) mentioning Silver 100  https://www.richersounds.com/search.php?search_query=monitor audio silver 100
-2026-11-24 22:06:24    richersounds   9 link(s) mentioning Silver 100  https://www.richersounds.com/search.php?search_query=monitor audio silver 50
-2026-11-24 22:06:27  richersounds   0 matching listing(s)
-2026-11-24 22:06:37    premiumsound   1 link(s) mentioning Silver 100  https://premiumsound.co.uk/?s=monitor audio silver 100&post_type=product
-2026-11-24 22:06:47    premiumsound   1 link(s) mentioning Silver 100  https://premiumsound.co.uk/?s=monitor audio silver 50&post_type=product
-2026-11-24 22:06:50  premiumsound   0 matching listing(s)
-2026-11-24 22:07:03    petertyson     2 link(s) mentioning Silver 100  https://petertyson.co.uk/catalogsearch/result/?q=monitor audio silver 100
-2026-11-24 22:07:17    petertyson     3 link(s) mentioning Silver 100  https://petertyson.co.uk/catalogsearch/result/?q=monitor audio silver 50
-2026-11-24 22:07:20  petertyson     1 matching listing(s)
-2026-11-24 22:07:28  hifix          0 matching listing(s)
-2026-11-24 22:07:38  audiovenue     0 matching listing(s)
-2026-11-24 22:07:47  dougbrady      0 matching listing(s)
 2026-11-24 22:07:55  hifisound      0 matching listing(s)
 2026-11-24 22:08:07    sevenoaks      1 link(s) mentioning Silver 100  https://www.sevenoakssoundandvision.co.uk/cssearch.aspx?searchterm=monitor audio silver 100
 2026-11-24 22:08:19    sevenoaks      1 link(s) mentioning Silver 100  https://www.sevenoakssoundandvision.co.uk/cssearch.aspx?searchterm=monitor audio silver 50
@@ -2998,3 +2929,72 @@
 2026-11-29 00:11:36  hifishark      2 matching listing(s)
 2026-11-29 00:11:42  done: 0 new, 18 total tracked → listings.html
 2026-11-29 00:11:42  ebay           1 matching listing(s)
+2026-11-29 01:14:08    gumtree        1 link(s) mentioning Silver 100  https://www.gumtree.com/search?q=monitor audio silver 100
+2026-11-29 01:14:17    gumtree        0 link(s) mentioning Silver 100  https://www.gumtree.com/search?q=monitor audio silver 1007g
+2026-11-29 01:14:27    gumtree        0 link(s) mentioning Silver 100  https://www.gumtree.com/search?q=monitor audio silver 100 limited edition
+2026-11-29 01:14:35    gumtree        0 link(s) mentioning Silver 100  https://www.gumtree.com/search?q=monitor audio silver 50
+2026-11-29 01:14:38  gumtree        0 matching listing(s)
+2026-11-29 01:14:47    preloved       0 link(s) mentioning Silver 100  https://www.preloved.co.uk/search?keyword=monitor audio silver 100
+2026-11-29 01:14:55    preloved       0 link(s) mentioning Silver 100  https://www.preloved.co.uk/search?keyword=monitor audio silver 1007g
+2026-11-29 01:15:04    preloved       0 link(s) mentioning Silver 100  https://www.preloved.co.uk/search?keyword=monitor audio silver 100 limited edition
+2026-11-29 01:15:12    preloved       0 link(s) mentioning Silver 100  https://www.preloved.co.uk/search?keyword=monitor audio silver 50
+2026-11-29 01:15:15  preloved       0 matching listing(s)
+2026-11-29 01:15:24    vinted         0 link(s) mentioning Silver 100  https://www.vinted.co.uk/catalog?search_text=monitor audio silver 100
+2026-11-29 01:15:34    vinted         0 link(s) mentioning Silver 100  https://www.vinted.co.uk/catalog?search_text=monitor audio silver 1007g
+2026-11-29 01:15:43    vinted         0 link(s) mentioning Silver 100  https://www.vinted.co.uk/catalog?search_text=monitor audio silver 100 limited edition
+2026-11-29 01:15:53    vinted         0 link(s) mentioning Silver 100  https://www.vinted.co.uk/catalog?search_text=monitor audio silver 50
+2026-11-29 01:15:56  vinted         0 matching listing(s)
+2026-11-29 01:16:06    cashconverters   0 link(s) mentioning Silver 100  https://www.cashconverters.co.uk/search-results?query=monitor audio silver 100
+2026-11-29 01:16:15    cashconverters   0 link(s) mentioning Silver 100  https://www.cashconverters.co.uk/search-results?query=monitor audio silver 1007g
+2026-11-29 01:16:25    cashconverters   0 link(s) mentioning Silver 100  https://www.cashconverters.co.uk/search-results?query=monitor audio silver 100 limited edition
+2026-11-29 01:16:34    cashconverters   1 link(s) mentioning Silver 100  https://www.cashconverters.co.uk/search-results?query=monitor audio silver 50
+2026-11-29 01:16:37  cashconverters 0 matching listing(s)
+2026-11-29 01:16:49    shpock         0 link(s) mentioning Silver 100  https://www.shpock.com/en-gb/results?q=monitor audio silver 100
+2026-11-29 01:17:01    shpock         0 link(s) mentioning Silver 100  https://www.shpock.com/en-gb/results?q=monitor audio silver 1007g
+2026-11-29 01:17:12    shpock         0 link(s) mentioning Silver 100  https://www.shpock.com/en-gb/results?q=monitor audio silver 100 limited edition
+2026-11-29 01:17:24    shpock         0 link(s) mentioning Silver 100  https://www.shpock.com/en-gb/results?q=monitor audio silver 50
+2026-11-29 01:17:27  shpock         0 matching listing(s)
+2026-11-29 01:17:37    richersounds_le unavailable  https://www.richersounds.com/monitor-audio-silver-100-7g-le-carbon-black-metallic/
+2026-11-29 01:17:44    richersounds_le unavailable  https://www.richersounds.com/monitor-audio-silver-100-7g-le-carbon-black-metallic-in-store-clearance/
+2026-11-29 01:17:44  richersounds_le 0 matching listing(s)
+2026-11-29 01:17:55    richersounds   8 link(s) mentioning Silver 100  https://www.richersounds.com/search.php?search_query=monitor audio silver 100
+2026-11-29 01:18:08    richersounds   7 link(s) mentioning Silver 100  https://www.richersounds.com/search.php?search_query=monitor audio silver 50
+2026-11-29 01:18:11  richersounds   3 matching listing(s)
+2026-11-29 01:18:20    premiumsound   1 link(s) mentioning Silver 100  https://premiumsound.co.uk/?s=monitor audio silver 100&post_type=product
+2026-11-29 01:18:31    premiumsound   1 link(s) mentioning Silver 100  https://premiumsound.co.uk/?s=monitor audio silver 50&post_type=product
+2026-11-29 01:18:34  premiumsound   0 matching listing(s)
+2026-11-29 01:18:47    petertyson     2 link(s) mentioning Silver 100  https://petertyson.co.uk/catalogsearch/result/?q=monitor audio silver 100
+2026-11-29 01:19:00    petertyson     3 link(s) mentioning Silver 100  https://petertyson.co.uk/catalogsearch/result/?q=monitor audio silver 50
+2026-11-29 01:19:03  petertyson     1 matching listing(s)
+2026-11-29 01:19:12  hifix          0 matching listing(s)
+2026-11-29 01:19:23  audiovenue     0 matching listing(s)
+2026-11-29 01:19:32  dougbrady      0 matching listing(s)
+2026-11-29 01:19:41  hifisound      0 matching listing(s)
+2026-11-29 01:19:54    sevenoaks      1 link(s) mentioning Silver 100  https://www.sevenoakssoundandvision.co.uk/cssearch.aspx?searchterm=monitor audio silver 100
+2026-11-29 01:20:06    sevenoaks      1 link(s) mentioning Silver 100  https://www.sevenoakssoundandvision.co.uk/cssearch.aspx?searchterm=monitor audio silver 50
+2026-11-29 01:20:09  sevenoaks      1 matching listing(s)
+2026-11-29 01:20:20    vickers        1 link(s) mentioning Silver 100  https://www.vickershifi.com/Search?SearchString=monitor audio silver 100
+2026-11-29 01:20:30    vickers        2 link(s) mentioning Silver 100  https://www.vickershifi.com/Search?SearchString=monitor audio silver 50
+2026-11-29 01:20:33  vickers        0 matching listing(s)
+2026-11-29 01:20:43    vickers_sale   0 link(s) mentioning Silver 100  https://www.vickershifi.com/sale/sale-ex-dem
+2026-11-29 01:20:54    vickers_sale   0 link(s) mentioning Silver 100  https://www.vickershifi.com/sale/sale-offers
+2026-11-29 01:20:57  vickers_sale   0 matching listing(s)
+2026-11-29 01:21:05    weybridge      3 link(s) mentioning Silver 100  https://www.weybridge-audio.co.uk/search?q=monitor audio silver 100
+2026-11-29 01:21:14    weybridge      3 link(s) mentioning Silver 100  https://www.weybridge-audio.co.uk/search?q=monitor audio silver 50
+2026-11-29 01:21:17  weybridge      0 matching listing(s)
+2026-11-29 01:21:25    referenceaudio   3 link(s) mentioning Silver 100  https://www.referenceaudio.co.uk/search?q=monitor audio silver 100
+2026-11-29 01:21:34    referenceaudio   3 link(s) mentioning Silver 100  https://www.referenceaudio.co.uk/search?q=monitor audio silver 50
+2026-11-29 01:21:37  referenceaudio 0 matching listing(s)
+2026-11-29 01:21:47    analogueseduction   2 link(s) mentioning Silver 100  https://www.analogueseduction.net/search/for/monitor audio silver 100/
+2026-11-29 01:21:57    analogueseduction   2 link(s) mentioning Silver 100  https://www.analogueseduction.net/search/for/monitor audio silver 50/
+2026-11-29 01:22:00  analogueseduction 0 matching listing(s)
+2026-11-29 01:22:03    amazon       page failed: HTTP 503  https://www.amazon.co.uk/s?k=monitor audio silver 100
+2026-11-29 01:22:06    amazon       page failed: HTTP 503  https://www.amazon.co.uk/s?k=monitor audio silver 50
+2026-11-29 01:22:09  amazon         FAILED (2 in a row): HTTP 503
+2026-11-29 01:22:37    hifishark      4 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100
+2026-11-29 01:23:07    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 1007g
+2026-11-29 01:23:37    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100 limited edition
+2026-11-29 01:24:05    hifishark      7 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 50
+2026-11-29 01:24:08  hifishark      1 matching listing(s)
+2026-11-29 01:24:13  done: 0 new, 18 total tracked → listings.html
+2026-11-29 01:24:13  ebay           1 matching listing(s)
