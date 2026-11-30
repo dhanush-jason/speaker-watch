@@ -2,7 +2,7 @@ name: Speaker watch
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # quick: HiFi Shark (eBay UK) + eBay API
+    - cron: "*/15 * * * *"   # quick: HiFi Shark (eBay UK), eBay API, Peter Tyson
     - cron: "7 */3 * * *"    # full: every site the cloud can reach
   workflow_dispatch:
     inputs:
@@ -53,7 +53,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             if [ -n "${{ inputs.sources }}" ]; then ARGS="--only ${{ inputs.sources }}"; else ARGS="--skip $MAC_ONLY"; fi
           elif [ "${{ github.event.schedule }}" = "*/15 * * * *" ]; then
-            ARGS="--only hifishark ebay"
+            ARGS="--only hifishark ebay petertyson"
           else
             ARGS="--skip $MAC_ONLY"
           fi

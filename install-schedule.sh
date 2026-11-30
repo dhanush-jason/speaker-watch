@@ -1,6 +1,7 @@
 #!/bin/bash
 # Installs two launchd jobs for the current user:
-#   speakerwatch.sites    – the sites GitHub can't reach (Peter Tyson clearance, Quantum AV, Amazon), every 3 hours
+#   speakerwatch.petertyson – Peter Tyson's clearance pages (they block GitHub), every hour
+#   speakerwatch.sites    – the other sites GitHub can't reach (Quantum AV, Amazon), every 3 hours
 #   speakerwatch.facebook – Facebook only, at 10:00 and 20:00
 # After each check, sync.sh sends the results to GitHub and copies back the
 # combined listings.html, so the page here shows the cloud's finds too.
@@ -17,7 +18,7 @@ PY="$DIR/.venv/bin/python"
 LA="$HOME/Library/LaunchAgents"
 mkdir -p "$LA"
 
-for job in sites facebook quick; do
+for job in sites petertyson facebook quick; do
   launchctl unload "$LA/com.speakerwatch.$job.plist" 2>/dev/null || true
   rm -f "$LA/com.speakerwatch.$job.plist"
 done
@@ -62,7 +63,10 @@ EOF
 # watch.py --if-due decides whether a check is actually due.
 # Everything else now runs on GitHub (github.com/dhanush-jason/speaker-watch).
 # The Mac checks only the sites that block GitHub's servers: every 3 hours.
-write_plist sites "<string>--only</string><string>petertyson_clearance</string><string>quantumav</string><string>quantumav_clearance</string><string>amazon</string><string>--if-due</string><string>175</string>" \
+# Peter Tyson's clearance pages are the most valuable: every hour.
+write_plist petertyson "<string>--only</string><string>petertyson_clearance</string><string>--if-due</string><string>55</string>" \
+  "<key>StartInterval</key><integer>900</integer><key>RunAtLoad</key><true/>"
+write_plist sites "<string>--only</string><string>quantumav</string><string>quantumav_clearance</string><string>amazon</string><string>--if-due</string><string>175</string>" \
   "<key>StartInterval</key><integer>900</integer><key>RunAtLoad</key><true/>"
 write_plist facebook "<string>--only</string><string>facebook</string>" \
   "<key>StartCalendarInterval</key><array>
