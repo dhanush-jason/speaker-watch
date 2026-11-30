@@ -45,7 +45,7 @@ jobs:
         env:
           WATCH_DATA_DIR: data
           # these block GitHub's servers, so the Mac checks them
-          MAC_ONLY: facebook petertyson_clearance quantumav quantumav_clearance
+          MAC_ONLY: facebook petertyson_clearance quantumav quantumav_clearance amazon
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}

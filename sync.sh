@@ -4,7 +4,7 @@
 # shows everything the cloud found too. Runs after each scheduled Mac check.
 cd "$(dirname "$0")"
 REPO="$PWD/repo"
-MAC_ONLY="facebook petertyson_clearance quantumav quantumav_clearance"
+MAC_ONLY="facebook petertyson_clearance quantumav quantumav_clearance amazon"
 export PATH="$HOME/.local/bin:/usr/bin:/bin:/usr/local/bin:/opt/homebrew/bin"
 if [[ ! -d "$REPO/.git" ]]; then
   git clone -q https://github.com/dhanush-jason/speaker-watch.git "$REPO" || exit 1
