@@ -1,10 +1,3 @@
-2026-11-26 16:18:33  analogueseduction 0 matching listing(s)
-2026-11-26 16:18:36    amazon       page failed: HTTP 503  https://www.amazon.co.uk/s?k=monitor audio silver 100
-2026-11-26 16:18:39    amazon       page failed: HTTP 503  https://www.amazon.co.uk/s?k=monitor audio silver 50
-2026-11-26 16:18:42  amazon         FAILED (1 in a row): HTTP 503
-2026-11-26 16:19:10    hifishark      5 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100
-2026-11-26 16:19:39    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 1007g
-2026-11-26 16:20:07    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100 limited edition
 2026-11-26 16:20:35    hifishark      9 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 50
 2026-11-26 16:20:38  hifishark      2 matching listing(s)
 2026-11-26 16:20:44  done: 0 new, 14 total tracked → listings.html
@@ -2998,3 +2991,10 @@
 2026-11-30 19:57:53  hifishark      2 matching listing(s)
 2026-11-30 19:57:59  done: 0 new, 18 total tracked → listings.html
 2026-11-30 19:57:59  ebay           1 matching listing(s)
+2026-11-30 20:35:09    hifishark      4 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100
+2026-11-30 20:35:40    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 1007g
+2026-11-30 20:36:09    hifishark      0 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 100 limited edition
+2026-11-30 20:36:38    hifishark      7 link(s) mentioning Silver 100  https://www.hifishark.com/search?q=monitor audio silver 50
+2026-11-30 20:36:41  hifishark      1 matching listing(s)
+2026-11-30 20:36:46  done: 0 new, 18 total tracked → listings.html
+2026-11-30 20:36:46  ebay           1 matching listing(s)
