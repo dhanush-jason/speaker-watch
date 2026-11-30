@@ -69,7 +69,7 @@
    "gen": "Silver 50 8G",
    "source": "Peter Tyson",
    "first_seen": "2026-11-14T17:47:33",
-   "last_seen": "2026-11-30T19:12:59",
+   "last_seen": "2026-11-30T19:53:37",
    "edition": "",
    "missed": 0
   },
@@ -230,9 +230,9 @@
    "last_ok": "2026-11-30T19:12:59"
   },
   "amazon": {
-   "fails": 5,
+   "fails": 0,
    "count": 0,
-   "last_ok": "2026-11-30T04:20:57"
+   "last_ok": "2026-11-30T19:53:37"
   },
   "richersounds_le": {
    "fails": 0,
@@ -267,7 +267,7 @@
   "petertyson_clearance": {
    "fails": 0,
    "count": 1,
-   "last_ok": "2026-11-30T17:39:16"
+   "last_ok": "2026-11-30T19:53:37"
   },
   "vickers": {
    "fails": 0,
@@ -297,12 +297,12 @@
   "quantumav": {
    "fails": 0,
    "count": 0,
-   "last_ok": "2026-11-30T17:39:16"
+   "last_ok": "2026-11-30T19:53:37"
   },
   "quantumav_clearance": {
    "fails": 0,
    "count": 0,
-   "last_ok": "2026-11-30T17:39:16"
+   "last_ok": "2026-11-30T19:53:37"
   },
   "weybridge": {
    "fails": 0,
