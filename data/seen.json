@@ -69,7 +69,7 @@
    "gen": "Silver 50 8G",
    "source": "Peter Tyson",
    "first_seen": "2026-11-14T17:47:33",
-   "last_seen": "2026-12-01T08:30:20",
+   "last_seen": "2026-12-01T09:34:04",
    "edition": "",
    "missed": 0
   },
@@ -267,7 +267,7 @@
   "petertyson_clearance": {
    "fails": 0,
    "count": 1,
-   "last_ok": "2026-12-01T00:31:11"
+   "last_ok": "2026-12-01T09:34:04"
   },
   "vickers": {
    "fails": 0,
