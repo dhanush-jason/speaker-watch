@@ -266,8 +266,8 @@
   },
   "petertyson_clearance": {
    "fails": 0,
-   "count": 1,
-   "last_ok": "2026-12-01T11:00:34"
+   "count": 0,
+   "last_ok": "2026-12-01T15:02:05"
   },
   "vickers": {
    "fails": 0,
