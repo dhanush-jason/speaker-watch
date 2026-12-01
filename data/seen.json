@@ -191,6 +191,17 @@
    "last_seen": "2026-12-01T17:03:59",
    "edition": "",
    "missed": 0
+  },
+  "https://www.quantumav.co.uk/monitor-audio-silver-50-8g-bookshelf-speakers-european-walnut-pair": {
+   "title": "Monitor Audio Silver 50 8G Bookshelf Speakers European Walnut (Pair) \ud83c\udf81 \u00a350 Free Stuff \ud83c\udff7\ufe0f 15% OFF \ud83d\udee1\ufe0f Free 6 Year Warranty Was \u00a3799.00 Save \u00a3120.00 \u00a3679.00 \u2713 In Stock, Guaranteed",
+   "url": "https://www.quantumav.co.uk/monitor-audio-silver-50-8g-bookshelf-speakers-european-walnut-pair",
+   "price": "\u00a3679.00",
+   "gen": "Silver 50 8G",
+   "source": "Quantum AV",
+   "first_seen": "2026-12-01T19:30:45",
+   "last_seen": "2026-12-01T19:30:45",
+   "edition": "",
+   "missed": 0
   }
  },
  "sources": {
@@ -232,7 +243,7 @@
   "amazon": {
    "fails": 0,
    "count": 0,
-   "last_ok": "2026-12-01T14:51:39"
+   "last_ok": "2026-12-01T19:30:45"
   },
   "richersounds_le": {
    "fails": 0,
@@ -296,13 +307,13 @@
   },
   "quantumav": {
    "fails": 0,
-   "count": 0,
-   "last_ok": "2026-12-01T14:51:39"
+   "count": 1,
+   "last_ok": "2026-12-01T19:30:45"
   },
   "quantumav_clearance": {
    "fails": 0,
    "count": 0,
-   "last_ok": "2026-12-01T14:51:39"
+   "last_ok": "2026-12-01T19:30:45"
   },
   "weybridge": {
    "fails": 0,
