@@ -199,7 +199,7 @@
    "gen": "Silver 50 8G",
    "source": "Quantum AV",
    "first_seen": "2026-12-01T19:30:45",
-   "last_seen": "2026-12-03T08:24:54",
+   "last_seen": "2026-12-03T12:19:37",
    "edition": "",
    "missed": 0
   }
@@ -243,7 +243,7 @@
   "amazon": {
    "fails": 0,
    "count": 0,
-   "last_ok": "2026-12-03T08:24:54"
+   "last_ok": "2026-12-03T12:19:37"
   },
   "richersounds_le": {
    "fails": 0,
@@ -308,12 +308,12 @@
   "quantumav": {
    "fails": 0,
    "count": 1,
-   "last_ok": "2026-12-03T08:24:54"
+   "last_ok": "2026-12-03T12:19:37"
   },
   "quantumav_clearance": {
    "fails": 0,
    "count": 0,
-   "last_ok": "2026-12-03T08:24:54"
+   "last_ok": "2026-12-03T12:19:37"
   },
   "weybridge": {
    "fails": 0,
