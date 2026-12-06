@@ -133,7 +133,7 @@
    "gen": "Silver 100 ?",
    "source": "HiFi Shark (eBay UK, dealers, forums)",
    "first_seen": "2026-11-24T13:43:58",
-   "last_seen": "2026-12-06T15:53:15",
+   "last_seen": "2026-12-06T16:03:44",
    "edition": "",
    "missed": 0
   },
@@ -146,7 +146,7 @@
    "first_seen": "2026-11-24T16:15:54",
    "last_seen": "2026-11-25T13:26:55",
    "edition": "",
-   "missed": 72
+   "missed": 71
   },
   "https://www.sevenoakssoundandvision.co.uk/p-129304-monitor-audio-silver-50-8g-bookshelf-speakers.aspx": {
    "title": "Monitor Audio Silver 50 8G Bookshelf Speakers",
@@ -210,7 +210,7 @@
    "gen": "Silver 100 7G",
    "source": "HiFi Shark (eBay UK, dealers, forums)",
    "first_seen": "2026-12-04T22:34:13",
-   "last_seen": "2026-12-06T15:53:15",
+   "last_seen": "2026-12-06T16:03:44",
    "edition": "",
    "missed": 0
   },
@@ -221,7 +221,7 @@
    "gen": "Silver 100 7G",
    "source": "eBay UK",
    "first_seen": "2026-12-05T11:18:06",
-   "last_seen": "2026-12-06T15:53:15",
+   "last_seen": "2026-12-06T16:03:44",
    "edition": "",
    "missed": 0
   },
@@ -255,8 +255,8 @@
   },
   "hifishark": {
    "fails": 0,
-   "count": 2,
-   "last_ok": "2026-12-06T15:53:15"
+   "count": 3,
+   "last_ok": "2026-12-06T16:03:44"
   },
   "richersounds": {
    "fails": 0,
@@ -271,7 +271,7 @@
   "petertyson": {
    "fails": 0,
    "count": 0,
-   "last_ok": "2026-12-06T15:53:15"
+   "last_ok": "2026-12-06T16:03:44"
   },
   "amazon": {
    "fails": 0,
@@ -366,7 +366,7 @@
   "ebay": {
    "fails": 0,
    "count": 3,
-   "last_ok": "2026-12-06T15:53:15"
+   "last_ok": "2026-12-06T16:03:44"
   }
  }
 }
