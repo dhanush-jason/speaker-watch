@@ -43,6 +43,8 @@ SOURCES = [
             for city in ["london", "birmingham", "manchester", "leeds", "bristol", "glasgow", "edinburgh", "cardiff", "belfast"]
         ],
         "wait_ms": 6000,
+        # Facebook mixes in "just listed" items from abroad ($, €): UK only
+        "gbp_only": True,
         # scroll a couple of times so more results load
         "prepare": "async () => { for (let i=0;i<3;i++){ window.scrollBy(0, 2500); await new Promise(r=>setTimeout(r,1500)); } }",
     },
