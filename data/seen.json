@@ -7,7 +7,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:20:25",
-   "last_seen": "2026-12-06T10:46:05",
+   "last_seen": "2026-12-06T20:08:56",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1627958212191070": {
@@ -17,7 +17,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:26:57",
-   "last_seen": "2026-12-06T10:46:05",
+   "last_seen": "2026-12-06T20:08:56",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1810623266658317": {
@@ -27,7 +27,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-10T20:05:09",
-   "last_seen": "2026-12-06T10:46:05",
+   "last_seen": "2026-12-06T20:08:56",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1844790390007870": {
@@ -235,13 +235,24 @@
    "last_seen": "2026-12-06T21:54:10",
    "edition": "",
    "missed": 0
+  },
+  "https://www.facebook.com/marketplace/item/2719445391809966": {
+   "title": "Just listed $900 Monitor Audio Silver 100 7g Bookshelf Speakers Livermore, CA",
+   "url": "https://www.facebook.com/marketplace/item/2719445391809966/?ref=search&referral_code=null&referral_story_type=post&__tn__=!%3AD",
+   "price": "$900",
+   "gen": "Silver 100 7G",
+   "source": "Facebook Marketplace",
+   "first_seen": "2026-12-06T20:08:56",
+   "last_seen": "2026-12-06T20:08:56",
+   "edition": "",
+   "missed": 0
   }
  },
  "sources": {
   "facebook": {
    "fails": 0,
-   "count": 3,
-   "last_ok": "2026-12-06T10:46:05"
+   "count": 4,
+   "last_ok": "2026-12-06T20:08:56"
   },
   "gumtree": {
    "fails": 0,
