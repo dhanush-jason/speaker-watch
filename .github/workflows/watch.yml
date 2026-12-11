@@ -39,7 +39,8 @@ jobs:
       - name: Install
         run: |
           pip install -r requirements.txt
-          python -m playwright install --with-deps chromium
+          # package servers sometimes refuse a download for a moment: try 3 times
+          for i in 1 2 3; do python -m playwright install --with-deps chromium && break; [ $i = 3 ] && exit 1; sleep 30; done
 
       - name: Check sites
         env:
