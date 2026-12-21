@@ -7,7 +7,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:20:25",
-   "last_seen": "2026-12-21T10:00:02",
+   "last_seen": "2026-12-21T20:05:53",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1627958212191070": {
@@ -17,7 +17,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:26:57",
-   "last_seen": "2026-12-21T10:00:02",
+   "last_seen": "2026-12-21T20:05:53",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1810623266658317": {
@@ -27,7 +27,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-10T20:05:09",
-   "last_seen": "2026-12-21T10:00:02",
+   "last_seen": "2026-12-21T20:05:53",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1844790390007870": {
@@ -265,7 +265,7 @@
    "gen": "Silver 100 ?",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-16T20:15:28",
-   "last_seen": "2026-12-21T10:00:02",
+   "last_seen": "2026-12-21T20:05:53",
    "edition": "",
    "missed": 0
   },
@@ -281,13 +281,13 @@
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1182114781346855": {
-   "title": "Just listed \u00a3450 Monitor audio silver 100 7g Wisbech",
+   "title": "\u00a3450 Monitor audio silver 100 7g Wisbech",
    "url": "https://www.facebook.com/marketplace/item/1182114781346855/?ref=search&referral_code=null&referral_story_type=post&__tn__=!%3AD",
    "price": "\u00a3450",
    "gen": "Silver 100 7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-20T20:44:54",
-   "last_seen": "2026-12-21T10:00:02",
+   "last_seen": "2026-12-21T20:05:53",
    "edition": "",
    "missed": 0
   },
@@ -318,7 +318,7 @@
   "facebook": {
    "fails": 0,
    "count": 5,
-   "last_ok": "2026-12-21T10:00:02"
+   "last_ok": "2026-12-21T20:05:53"
   },
   "gumtree": {
    "fails": 0,
