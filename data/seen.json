@@ -320,7 +320,7 @@
    "gen": "Silver 100 7G",
    "source": "Peter Tyson",
    "first_seen": "2026-12-22T10:07:03",
-   "last_seen": "2026-12-22T14:37:12",
+   "last_seen": "2026-12-22T15:15:50",
    "edition": "",
    "missed": 0
   },
@@ -410,7 +410,7 @@
   "petertyson_clearance": {
    "fails": 0,
    "count": 1,
-   "last_ok": "2026-12-22T14:14:26"
+   "last_ok": "2026-12-22T15:15:50"
   },
   "vickers": {
    "fails": 0,
