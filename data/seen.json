@@ -50,7 +50,7 @@
    "first_seen": "2026-11-12T23:26:12",
    "last_seen": "2026-11-22T03:47:05",
    "edition": "",
-   "missed": 875
+   "missed": 876
   },
   "https://petertyson.co.uk/manufacturer-refurbished-monitor-audio-silver-50-8g-bookshelf-speakers-high-gloss-black": {
    "title": "Manufacturer Refurbished - Monitor Audio Silver 50 8G Bookshelf Speakers - High Gloss Black",
@@ -92,7 +92,7 @@
    "first_seen": "2026-11-15T14:36:04",
    "last_seen": "2026-11-20T04:38:42",
    "edition": "",
-   "missed": 875
+   "missed": 876
   },
   "https://petertyson.co.uk/nearly-new-monitor-audio-silver-100-7g-bookshelf-speakers-black-gloss": {
    "title": "Nearly New - Monitor Audio Silver 100 7G Bookshelf Speakers - Black Gloss",
@@ -113,7 +113,7 @@
    "first_seen": "2026-11-22T03:47:05",
    "last_seen": "2026-11-22T03:47:05",
    "edition": "",
-   "missed": 875
+   "missed": 876
   },
   "https://www.ebay.co.uk/itm/307297681498": {
    "title": "Monitor Audio Silver 100 7G Ltd Edition Heritage Green Speakers 817/999 \u00a3414 23 Nov 2026",
@@ -124,7 +124,7 @@
    "first_seen": "2026-11-23T20:36:43",
    "last_seen": "2026-11-24T16:42:48",
    "edition": "Heritage Green LE",
-   "missed": 875
+   "missed": 876
   },
   "https://www.ebay.co.uk/itm/840161610226": {
    "title": "MONITOR AUDIO SILVER 100 SPEAKERS \u00a3400 24 Nov 2026",
@@ -135,7 +135,7 @@
    "first_seen": "2026-11-24T13:43:58",
    "last_seen": "2026-12-14T17:56:26",
    "edition": "",
-   "missed": 349
+   "missed": 350
   },
   "https://www.cashconverters.co.uk/shop/music-tv--video/home-theatre-tvs--hifi-stereos/wired-speakers/stereo-speakers/019800151401": {
    "title": "Monitor Audio Silver 100 7G Walnut Bookshelf Speaker Brown Stereo Speakers Salisbury, South West",
@@ -212,7 +212,7 @@
    "first_seen": "2026-12-04T22:34:13",
    "last_seen": "2026-12-10T17:03:02",
    "edition": "",
-   "missed": 447
+   "missed": 448
   },
   "https://www.ebay.co.uk/itm/237229107287": {
    "title": "Monitor Audio Silver 100 7g speakers + Stands Satin White \u00a3455 5 Dec 2026",
@@ -223,7 +223,7 @@
    "first_seen": "2026-12-05T11:18:06",
    "last_seen": "2026-12-13T08:51:40",
    "edition": "",
-   "missed": 381
+   "missed": 382
   },
   "https://www.sevenoakssoundandvision.co.uk/p-9944031-monitor-audio-silver-100-8g-european-walnut-speakers-pair.aspx": {
    "title": "Monitor Audio Silver 100 8G (European Walnut) Speakers (Pair) Sevenoaks Sound and Vision \u00a31,099 9 Dec 2026",
@@ -232,7 +232,7 @@
    "gen": "Silver 100 8G",
    "source": "Sevenoaks Sound & Vision",
    "first_seen": "2026-12-05T18:57:23",
-   "last_seen": "2026-12-24T02:56:28",
+   "last_seen": "2026-12-24T09:38:09",
    "edition": "",
    "missed": 0
   },
@@ -243,7 +243,7 @@
    "gen": "Silver 50 8G",
    "source": "Sevenoaks Sound & Vision",
    "first_seen": "2026-12-12T19:16:57",
-   "last_seen": "2026-12-24T02:56:28",
+   "last_seen": "2026-12-24T09:38:09",
    "edition": "",
    "missed": 0
   },
@@ -276,7 +276,7 @@
    "gen": "Silver 100 8G",
    "source": "Peter Tyson",
    "first_seen": "2026-12-17T13:28:01",
-   "last_seen": "2026-12-24T02:56:28",
+   "last_seen": "2026-12-24T09:38:09",
    "edition": "",
    "missed": 0
   },
@@ -298,7 +298,7 @@
    "gen": "Silver 100 7G",
    "source": "HiFi Shark (eBay UK, dealers, forums)",
    "first_seen": "2026-12-20T23:27:04",
-   "last_seen": "2026-12-24T02:56:28",
+   "last_seen": "2026-12-24T09:38:09",
    "edition": "",
    "missed": 0
   },
@@ -309,7 +309,7 @@
    "gen": "Silver 100 7G",
    "source": "eBay UK",
    "first_seen": "2026-12-21T15:38:16",
-   "last_seen": "2026-12-24T02:56:28",
+   "last_seen": "2026-12-24T09:38:09",
    "edition": "Limited Edition",
    "missed": 0
   },
@@ -333,7 +333,7 @@
    "first_seen": "2026-12-22T10:14:52",
    "last_seen": "2026-12-24T02:56:28",
    "edition": "",
-   "missed": 0
+   "missed": 1
   },
   "https://www.gumtree.com/p/speakers/monitor-audio-silver-100-7g-speakers-walnut-as-new/1806348401": {
    "title": "1/2 Monitor Audio Silver 100 7G Speakers - Walnut, As New Collection only Pair of Monitor Audio Silver 100 7G speakers in walnut finish with stands and grills. These are in as new condition. Can be au",
@@ -365,8 +365,8 @@
   },
   "hifishark": {
    "fails": 0,
-   "count": 6,
-   "last_ok": "2026-12-24T02:56:28"
+   "count": 5,
+   "last_ok": "2026-12-24T09:38:09"
   },
   "richersounds": {
    "fails": 0,
@@ -381,7 +381,7 @@
   "petertyson": {
    "fails": 0,
    "count": 1,
-   "last_ok": "2026-12-24T02:56:28"
+   "last_ok": "2026-12-24T09:38:09"
   },
   "amazon": {
    "fails": 0,
@@ -476,7 +476,7 @@
   "ebay": {
    "fails": 0,
    "count": 2,
-   "last_ok": "2026-12-24T02:56:28"
+   "last_ok": "2026-12-24T09:38:09"
   }
  }
 }
