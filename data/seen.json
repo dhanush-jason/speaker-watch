@@ -7,7 +7,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:20:25",
-   "last_seen": "2026-12-25T20:52:08",
+   "last_seen": "2026-12-26T10:02:36",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1627958212191070": {
@@ -17,7 +17,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:26:57",
-   "last_seen": "2026-12-25T20:52:08",
+   "last_seen": "2026-12-26T10:02:36",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1810623266658317": {
@@ -27,7 +27,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-10T20:05:09",
-   "last_seen": "2026-12-25T20:52:08",
+   "last_seen": "2026-12-26T10:02:36",
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1844790390007870": {
@@ -265,7 +265,7 @@
    "gen": "Silver 100 ?",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-16T20:15:28",
-   "last_seen": "2026-12-25T20:52:08",
+   "last_seen": "2026-12-26T10:02:36",
    "edition": "",
    "missed": 0
   },
@@ -358,13 +358,13 @@
    "missed": 0
   },
   "https://www.facebook.com/marketplace/item/1595554306968102": {
-   "title": "Just listed \u00a3425 Monitor Audio Silver 100 7g Speakers Camberley",
+   "title": "\u00a3425 Monitor Audio Silver 100 7g Speakers Camberley",
    "url": "https://www.facebook.com/marketplace/item/1595554306968102/?ref=search&referral_code=null&referral_story_type=post&__tn__=!%3AD",
    "price": "\u00a3425",
    "gen": "Silver 100 7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-25T10:00:01",
-   "last_seen": "2026-12-25T20:52:08",
+   "last_seen": "2026-12-26T10:02:36",
    "edition": "",
    "missed": 0
   }
@@ -373,7 +373,7 @@
   "facebook": {
    "fails": 0,
    "count": 5,
-   "last_ok": "2026-12-25T20:52:08"
+   "last_ok": "2026-12-26T10:02:36"
   },
   "gumtree": {
    "fails": 0,
@@ -443,7 +443,7 @@
   "petertyson_clearance": {
    "fails": 0,
    "count": 0,
-   "last_ok": "2026-12-26T07:28:15"
+   "last_ok": "2026-12-26T12:06:38"
   },
   "vickers": {
    "fails": 0,
