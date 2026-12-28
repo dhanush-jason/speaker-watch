@@ -12,6 +12,7 @@ New listings trigger a macOS notification. Everything found is kept in
 seen.json and shown in listings.html.
 """
 import argparse
+import hashlib
 import base64
 import fcntl
 import html
@@ -43,8 +44,8 @@ EXTRACT_JS = (HERE / "extract.js").read_text()
 
 # "Silver 100", "Silver Series 100", "Silver 7G 100" (generation first, as Doug
 # Brady writes it) and typos like "Silver 1007G" (no space). Same for the 50.
-MODEL = re.compile(r"silver[^a-z0-9]{0,6}(?:series[^a-z0-9]{0,3})?(?:(\d{1,2})\s*g[^a-z0-9]{1,3})?(50|100)(?!\d)", re.I)
-GLUED = re.compile(r"silver[^a-z0-9]{0,6}(50|100)(\d{1,2})\s*g\b", re.I)
+MODEL = re.compile(r"silver[^a-z0-9£$€]{0,6}(?:series[^a-z0-9]{0,3})?(?:(\d{1,2})\s*g[^a-z0-9]{1,3})?(50|100)(?!\d)", re.I)
+GLUED = re.compile(r"silver[^a-z0-9£$€]{0,6}(50|100)(\d{1,2})\s*g\b", re.I)
 GEN = re.compile(r"(?<![a-z0-9])(?:(\d{1,2})\s*(?:g|gen|th\s*gen)|gen(?:eration)?\s*(\d{1,2}))(?![a-z])", re.I)
 GBP = re.compile(r"£\s?(\d[\d,]*(?:\.\d+)?)")
 # Parts are dropped unless the title is clearly about the speakers themselves
@@ -69,6 +70,7 @@ SHOW_DAYS = 14  # listings.html shows items seen in this many days
 # searches skip items now and then, so those wait a day instead.)
 GONE_AFTER = 3
 FAST_GONE = {"hifishark", "ebay", "gumtree", "preloved", "vinted", "cashconverters", "shpock"}
+GONE_NEWS_DAYS = 7  # don't announce "gone" for anything unseen longer than this
 LISTED = re.compile(r"\s*(\d{1,2} [A-Z][a-z]{2} \d{4})\s*$")
 
 
@@ -320,29 +322,118 @@ def ntfy_topic():
     return t
 
 
-def push(title, message, url=None, priority=4, tags=None):
-    """Phone push via ntfy.sh (free app). The topic name works like a password."""
+def seq_id(url):
+    """One notification per listing: a later push with the same id replaces it
+    (Android and web apps; the iPhone app shows it as a separate one)."""
+    return "listing-" + hashlib.sha1(normalise_url(url).encode()).hexdigest()[:16]
+
+
+def push(title, message, url=None, priority=4, tags=None, seq=None):
+    """Phone push via ntfy.sh (free app). The topic name works like a password.
+    Returns True if it was sent."""
     topic = ntfy_topic()
     if not topic:
-        return
+        return False
     body = {"topic": topic, "title": title, "message": message, "priority": priority}
     if url:
         body["click"] = url
         body["actions"] = [{"action": "view", "label": "Open listing", "url": url}]
     if tags:
         body["tags"] = tags
+    if seq:
+        body["sequence_id"] = seq
     try:
         req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json"})
         urllib.request.urlopen(req, timeout=20).read()
+        return True
     except Exception as e:
         log("push failed: %s" % e)
+        return False
 
 
-def notify(title, message, enabled=True, url=None, priority=4, tags=None):
+def clear_pushes():
+    """Delete the notifications ntfy still remembers (about the last 12 hours).
+    Older ones can only be cleared in the phone app."""
+    topic = ntfy_topic()
+    if not topic:
+        return
+    ids = {}
+    try:
+        with urllib.request.urlopen("https://ntfy.sh/%s/json?poll=1&since=all" % topic, timeout=30) as r:
+            for line in r.read().decode().splitlines():
+                m = json.loads(line)
+                k = m.get("sequence_id") or m["id"]
+                if m.get("event") == "message":
+                    ids[k] = True
+                elif m.get("event") == "message_delete":
+                    ids.pop(k, None)
+        for k in ids:
+            urllib.request.urlopen(urllib.request.Request(
+                "https://ntfy.sh/%s/%s" % (topic, k), method="DELETE"), timeout=20).read()
+            time.sleep(1)
+        log("cleared %d notification(s)" % len(ids))
+    except Exception as e:
+        log("clearing notifications failed: %s" % str(e).replace(topic, "<topic>"))
+
+
+def gen_label(v):
+    g = v["gen"].replace(" ?", "")
+    return "Silver 100 7G" if g == "7G" else "Silver 100" if g == "?" else g
+
+
+def push_listing(v, resend=False):
+    """The phone alert for one listing. Resent ones arrive quietly."""
+    if v.get("edition"):
+        dot = {"Heritage Green LE": "🟢", "Carbon Black LE": "⚫"}.get(v["edition"], "⭐")
+        args = ("%s %s%s %s" % (dot, v["edition"], "" if resend else " found!", v["price"] or ""),
+                "%s · %s" % (v["source"], v["title"][:110]))
+        pri, tags = 5, ["rotating_light"]
+    else:
+        args = ("%s%s: %s · %s" % ("" if resend else "New ", gen_label(v), v["price"] or "price?", v["source"]),
+                v["title"][:120])
+        pri, tags = 4, ["speaker"]
+    return args, dict(url=v["url"], priority=2 if resend else pri, tags=tags, seq=seq_id(v["url"]))
+
+
+def update_gone(state, quiet=False):
+    """Turn a listing's notification into "GONE" once it has sold or ended, and
+    back again if it reappears. quiet=True only records what is gone."""
+    last_ok = last_checks(state)
+    now = datetime.now()
+    for v in state["listings"].values():
+        gone = is_gone(v, last_ok)
+        what = "%s: %s · %s" % (gen_label(v), v["price"] or "price?", v["source"])
+        if gone and not v.get("gone_alerted"):
+            old = v["last_seen"] < (now - timedelta(days=GONE_NEWS_DAYS)).isoformat()
+            if quiet or old or push("GONE · " + what, "Sold or ended. " + v["title"][:110], url=v["url"],
+                                    priority=2, tags=["x"], seq=seq_id(v["url"])):
+                v["gone_alerted"] = now.isoformat(timespec="seconds")
+        elif not gone and v.get("gone_alerted"):
+            if quiet or push("Back · " + what, v["title"][:120], url=v["url"],
+                             priority=3, tags=["speaker"], seq=seq_id(v["url"])):
+                v["gone_alerted"] = ""
+
+
+def resend_active(state):
+    """Clear the phone's notifications and send one for each active listing."""
+    clear_pushes()
+    update_gone(state, quiet=True)
+    last_ok = last_checks(state)
+    active = sorted((v for v in state["listings"].values() if not is_gone(v, last_ok)),
+                    key=lambda v: (bool(v.get("edition")), v["first_seen"]))
+    sent = 0
+    for v in active:  # oldest first, so the newest ends up on top
+        args, kw = push_listing(v, resend=True)
+        sent += push(*args, **kw)
+        time.sleep(1)
+    log("resent %d of %d active listing(s)" % (sent, len(active)))
+
+
+def notify(title, message, enabled=True, url=None, priority=4, tags=None, seq=None):
     if not enabled:
         return
-    push(title, message, url, priority, tags)
+    push(title, message, url, priority, tags, seq)
     if sys.platform != "darwin":
         return
     if subprocess.run(["which", "terminal-notifier"], capture_output=True).returncode == 0:
@@ -355,19 +446,29 @@ def notify(title, message, enabled=True, url=None, priority=4, tags=None):
                         "-e", "end run", message, title])
 
 
-def write_html(state):
-    cutoff = (datetime.now() - timedelta(days=SHOW_DAYS)).isoformat()
-    items = [dict(v, key=k) for k, v in state["listings"].items() if v["last_seen"] >= cutoff]
+def last_checks(state):
+    """When each site (by label) was last checked successfully."""
     last_ok = {}
     for src in SOURCES + [{"name": "ebay", "label": "eBay UK"}]:
         t = state["sources"].get(src["name"], {}).get("last_ok", "")
         last_ok[src["label"]] = max(last_ok.get(src["label"], ""), t)
+    return last_ok
+
+
+def is_gone(v, last_ok):
+    # missing from several checks, or not seen for a day although the site has
+    # been checked since: probably sold or ended
+    return v.get("missed", 0) >= GONE_AFTER or (
+        v["last_seen"] < last_ok.get(v["source"], "")
+        and v["last_seen"] < (datetime.now() - timedelta(hours=24)).isoformat())
+
+
+def write_html(state):
+    cutoff = (datetime.now() - timedelta(days=SHOW_DAYS)).isoformat()
+    items = [dict(v, key=k) for k, v in state["listings"].items() if v["last_seen"] >= cutoff]
+    last_ok = last_checks(state)
     for v in items:
-        # not seen for a day although the site has been checked since:
-        # probably sold or ended (sites' searches can skip items now and then)
-        v["gone"] = v.get("missed", 0) >= GONE_AFTER or (
-            v["last_seen"] < last_ok.get(v["source"], "")
-            and v["last_seen"] < (datetime.now() - timedelta(hours=24)).isoformat())
+        v["gone"] = is_gone(v, last_ok)
         m = LISTED.search(v["title"])  # HiFi Shark titles end with the date it was listed
         v["listed"] = datetime.strptime(m.group(1), "%d %b %Y").strftime("%d %b") if m else ""
         v["shown_title"] = re.sub(r"\s*(US\$|[£€$])[\d,.]+\s*$", "", LISTED.sub("", v["title"])) if m else v["title"]
@@ -479,6 +580,8 @@ def main():
     ap.add_argument("--show", action="store_true", help="visible browser")
     ap.add_argument("--login", action="store_true", help="sign in to Facebook in the watcher's browser")
     ap.add_argument("--no-notify", action="store_true")
+    ap.add_argument("--resend", action="store_true",
+                    help="after checking, clear the phone's notifications and send one per active listing")
     ap.add_argument("--if-due", type=int, metavar="MIN",
                     help="only run if these sites haven't been checked in MIN minutes")
     ap.add_argument("--no-wait", action="store_true",
@@ -558,20 +661,28 @@ def main():
 
     notify_on = not args.no_notify
     special = [it for it in new_items if it.get("edition")]
+    if args.resend:  # covers new listings too
+        new_items = special = []
     for it in special:
-        dot = {"Heritage Green LE": "🟢", "Carbon Black LE": "⚫"}.get(it["edition"], "⭐")
-        notify("%s %s found! %s" % (dot, it["edition"], it["price"] or ""), "%s · %s" % (it["source"], it["title"][:110]), notify_on,
-               url=it["url"], priority=5, tags=["rotating_light"])
+        a, kw = push_listing(it)
+        notify(*a, notify_on, **kw)
     new_items = [it for it in new_items if not it.get("edition")]
     if first_run and new_items:
         notify("Speaker watch is running",
                "Found %d Silver 100 7G listing(s) to start with. Click to see them." % len(new_items), notify_on)
     else:
         for it in new_items[:5]:
-            notify("New %s: %s · %s" % (it["gen"].replace(" ?", ""), it["price"] or "price?", it["source"]), it["title"][:120], notify_on,
-                   url=it["url"], priority=4, tags=["speaker"])
+            a, kw = push_listing(it)
+            notify(*a, notify_on, **kw)
         if len(new_items) > 5:
             notify("Speaker watch", "…and %d more new listings" % (len(new_items) - 5), notify_on)
+    # GitHub has every site's results, so only it sends the "gone" updates
+    if os.environ.get("GITHUB_ACTIONS") and notify_on:
+        if args.resend:
+            resend_active(state)
+        else:
+            update_gone(state)
+        STATE_FILE.write_text(json.dumps(state, indent=1))
     for t, m in alerts:
         notify(t, m, notify_on, priority=2, tags=["warning"])
     log("done: %d new, %d total tracked → %s" % (len(new_items), len(state["listings"]), HTML_FILE.name))

@@ -32,7 +32,11 @@ for key, v in ours["listings"].items():
     if not t or v["last_seen"] >= t["last_seen"]:
         if t:
             v["first_seen"] = min(v["first_seen"], t["first_seen"])
+            if only:  # only GitHub sends the "gone" updates, so keep its record
+                v["gone_alerted"] = t.get("gone_alerted", "")
         theirs["listings"][key] = v
+    elif not only:
+        t["gone_alerted"] = v.get("gone_alerted", "")
 for name, s in ours["sources"].items():
     t = theirs["sources"].get(name)
     if not t or s.get("last_ok", "") >= t.get("last_ok", ""):

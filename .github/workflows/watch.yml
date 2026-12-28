@@ -10,6 +10,10 @@ on:
         description: "Sites to check (blank = all except Facebook), e.g. 'hifishark gumtree' or 'facebook'"
         required: false
         default: ""
+      resend:
+        description: "Clear the phone's notifications and send one per active listing"
+        type: boolean
+        default: false
 
 # one run at a time; queued runs wait so seen.json is never written twice at once
 concurrency:
@@ -58,6 +62,7 @@ jobs:
           else
             ARGS="--skip $MAC_ONLY"
           fi
+          if [ "${{ inputs.resend }}" = "true" ]; then ARGS="$ARGS --resend"; fi
           echo "python watch.py $ARGS"
           python watch.py $ARGS
 
