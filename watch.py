@@ -396,7 +396,17 @@ def push_listing(v, resend=False):
     return args, dict(url=v["url"], priority=2 if resend else pri, tags=tags, seq=seq_id(v["url"]))
 
 
-def update_gone(state, quiet=False):
+def push_drop(v, old):
+    """The phone alert for a price drop; replaces the listing's notification."""
+    a, b = gbp(v["price"]), gbp(old)
+    off = " (£%d less)" % round(b - a) if b and b > a else ""
+    return (("Price drop: %s, was %s · %s" % (v["price"], old, v.get("edition") or gen_label(v)),
+             "%s%s · %s" % (v["source"], off, v["title"][:110])),
+            dict(url=v["url"], priority=5 if v.get("edition") else 4,
+                 tags=["chart_with_downwards_trend"], seq=seq_id(v["url"])))
+
+
+def update_gone(state, quiet=False, skip=()):
     """Turn a listing's notification into "GONE" once it has sold or ended, and
     back again if it reappears. quiet=True only records what is gone."""
     last_ok = last_checks(state)
@@ -410,17 +420,17 @@ def update_gone(state, quiet=False):
                                     priority=2, tags=["x"], seq=seq_id(v["url"])):
                 v["gone_alerted"] = now.isoformat(timespec="seconds")
         elif not gone and v.get("gone_alerted"):
-            if quiet or push("Back · " + what, v["title"][:120], url=v["url"],
+            if quiet or v["url"] in skip or push("Back · " + what, v["title"][:120], url=v["url"],
                              priority=3, tags=["speaker"], seq=seq_id(v["url"])):
                 v["gone_alerted"] = ""
 
 
-def resend_active(state):
+def resend_active(state, skip=()):
     """Clear the phone's notifications and send one for each active listing."""
     clear_pushes()
     update_gone(state, quiet=True)
     last_ok = last_checks(state)
-    active = sorted((v for v in state["listings"].values() if not is_gone(v, last_ok)),
+    active = sorted((v for v in state["listings"].values() if not is_gone(v, last_ok) and v["url"] not in skip),
                     key=lambda v: (bool(v.get("edition")), v["first_seen"]))
     sent = 0
     for v in active:  # oldest first, so the newest ends up on top
@@ -543,7 +553,19 @@ def already_listed(state, title):
                for v in state["listings"].values())
 
 
-def record(state, name, label, result, error, now, new_items, alerts):
+def note_price(v, price, drops):
+    """Add (listing, old price) to drops when it gets cheaper than ever seen.
+    Under £1 is ignored (HiFi Shark leaves off the pence), and so are auctions."""
+    new, old = gbp(price), gbp(v["price"])
+    if new is None or "auction" in price:
+        return
+    low = v.get("low") or old
+    if low is not None and new <= low - 1:
+        drops.append((v, v["price"]))
+    v["low"] = new if low is None else min(low, new)
+
+
+def record(state, name, label, result, error, now, new_items, alerts, drops):
     s = state["sources"].setdefault(name, {"fails": 0})
     if error:
         s["fails"] = s.get("fails", 0) + 1
@@ -560,6 +582,7 @@ def record(state, name, label, result, error, now, new_items, alerts):
             continue  # a shop we search directly (e.g. Peter Tyson) already has it
         prev = state["listings"].get(key)
         if prev:
+            note_price(prev, it["price"], drops)
             prev.update(last_seen=now, price=it["price"], title=it["title"])
         else:
             state["listings"][key] = dict(it, url=key if "ebay.co.uk/itm/" in key else it["url"],
@@ -620,7 +643,7 @@ def main():
             return 0
     first_run = not state["listings"]
     now = datetime.now().isoformat(timespec="seconds")
-    new_items, alerts = [], []
+    new_items, alerts, drops = [], [], []
 
     if wanted:
         with sync_playwright() as pw:
@@ -642,7 +665,7 @@ def main():
                     result, err = scrape(ctx, src), None
                 except Exception as e:  # one site failing never stops the run
                     result, err = [], str(e).splitlines()[0][:200]
-                record(state, src["name"], src["label"], result, err, now, new_items, alerts)
+                record(state, src["name"], src["label"], result, err, now, new_items, alerts, drops)
                 time.sleep(2)
             ctx.close()
 
@@ -652,9 +675,9 @@ def main():
             if result is None:
                 log("ebay           skipped (no API key; HiFi Shark still covers eBay UK)")
             else:
-                record(state, "ebay", "eBay UK", result, None, now, new_items, alerts)
+                record(state, "ebay", "eBay UK", result, None, now, new_items, alerts, drops)
         except Exception as e:
-            record(state, "ebay", "eBay UK", [], str(e)[:200], now, new_items, alerts)
+            record(state, "ebay", "eBay UK", [], str(e)[:200], now, new_items, alerts, drops)
 
     STATE_FILE.write_text(json.dumps(state, indent=1))
     write_html(state)
@@ -679,10 +702,14 @@ def main():
     # GitHub has every site's results, so only it sends the "gone" updates
     if os.environ.get("GITHUB_ACTIONS") and notify_on:
         if args.resend:
-            resend_active(state)
+            resend_active(state, skip={v["url"] for v, _ in drops})
         else:
-            update_gone(state)
+            update_gone(state, skip={v["url"] for v, _ in drops})
         STATE_FILE.write_text(json.dumps(state, indent=1))
+    for v, old in drops:
+        log("price drop: %s -> %s  %s" % (old, v["price"], v["title"][:60]))
+        a, kw = push_drop(v, old)
+        notify(*a, notify_on, **kw)
     for t, m in alerts:
         notify(t, m, notify_on, priority=2, tags=["warning"])
     log("done: %d new, %d total tracked → %s" % (len(new_items), len(state["listings"]), HTML_FILE.name))
