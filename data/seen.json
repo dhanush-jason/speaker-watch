@@ -7,8 +7,9 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:20:25",
-   "last_seen": "2026-12-29T10:14:53",
+   "last_seen": "2026-12-29T20:02:22",
    "missed": 0,
+   "low": 450.0,
    "gone_alerted": ""
   },
   "https://www.facebook.com/marketplace/item/1627958212191070": {
@@ -18,8 +19,9 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:26:57",
-   "last_seen": "2026-12-29T10:14:53",
+   "last_seen": "2026-12-29T20:02:22",
    "missed": 0,
+   "low": 450.0,
    "gone_alerted": ""
   },
   "https://www.facebook.com/marketplace/item/1810623266658317": {
@@ -29,8 +31,9 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-10T20:05:09",
-   "last_seen": "2026-12-29T10:14:53",
+   "last_seen": "2026-12-29T20:02:22",
    "missed": 0,
+   "low": 430.0,
    "gone_alerted": ""
   },
   "https://www.facebook.com/marketplace/item/1844790390007870": {
@@ -290,9 +293,10 @@
    "gen": "Silver 100 ?",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-16T20:15:28",
-   "last_seen": "2026-12-29T10:14:53",
+   "last_seen": "2026-12-29T20:02:22",
    "edition": "",
    "missed": 0,
+   "low": 300.0,
    "gone_alerted": ""
   },
   "https://petertyson.co.uk/monitor-audio-silver-100-8g": {
@@ -385,9 +389,10 @@
    "gen": "Silver 100 7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-25T10:00:01",
-   "last_seen": "2026-12-29T10:14:53",
+   "last_seen": "2026-12-29T20:02:22",
    "edition": "",
    "missed": 0,
+   "low": 425.0,
    "gone_alerted": ""
   },
   "https://www.richersounds.com/monitor-audio-silver-100-8g-high-gloss-black": {
@@ -433,9 +438,10 @@
    "gen": "Silver 100 7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-28T20:00:05",
-   "last_seen": "2026-12-29T10:14:53",
+   "last_seen": "2026-12-29T20:02:22",
    "edition": "",
    "missed": 0,
+   "low": 445.0,
    "gone_alerted": ""
   },
   "https://www.facebook.com/marketplace/item/1034779473027837": {
@@ -466,7 +472,7 @@
   "facebook": {
    "fails": 0,
    "count": 6,
-   "last_ok": "2026-12-29T10:14:53"
+   "last_ok": "2026-12-29T20:02:22"
   },
   "gumtree": {
    "fails": 0,
