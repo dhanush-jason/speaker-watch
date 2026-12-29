@@ -239,7 +239,7 @@
    "first_seen": "2026-12-05T11:18:06",
    "last_seen": "2026-12-13T08:51:40",
    "edition": "",
-   "missed": 420,
+   "missed": 421,
    "gone_alerted": "2026-12-28T22:48:20"
   },
   "https://www.sevenoakssoundandvision.co.uk/p-9944031-monitor-audio-silver-100-8g-european-walnut-speakers-pair.aspx": {
@@ -327,13 +327,14 @@
   "https://www.ebay.co.uk/itm/880225710021": {
    "title": "Monitor Audio Silver 100 7G Limited Edition With Stands feet and Box",
    "url": "https://www.ebay.co.uk/itm/880225710021",
-   "price": "\u00a31434.70",
+   "price": "\u00a31179.70",
    "gen": "Silver 100 7G",
    "source": "eBay UK",
    "first_seen": "2026-12-21T15:38:16",
-   "last_seen": "2026-12-29T11:38:06",
+   "last_seen": "2026-12-29T16:49:33",
    "edition": "Limited Edition",
-   "missed": 0
+   "missed": 0,
+   "low": 1179.7
   },
   "https://petertyson.co.uk/pre-loved-monitor-audio-silver-100-7g-black-gloss": {
    "title": "Pre-Loved - Monitor Audio Silver 100 7G Bookshelf Speakers - Black Gloss",
@@ -356,7 +357,7 @@
    "first_seen": "2026-12-22T10:14:52",
    "last_seen": "2026-12-24T02:56:28",
    "edition": "",
-   "missed": 39,
+   "missed": 40,
    "gone_alerted": "2026-12-28T22:48:20"
   },
   "https://www.gumtree.com/p/speakers/monitor-audio-silver-100-7g-speakers-walnut-as-new/1806348401": {
@@ -569,7 +570,7 @@
   "ebay": {
    "fails": 0,
    "count": 1,
-   "last_ok": "2026-12-29T11:38:06"
+   "last_ok": "2026-12-29T16:49:33"
   }
  }
 }
