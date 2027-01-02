@@ -7,7 +7,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:20:25",
-   "last_seen": "2027-01-01T20:15:07",
+   "last_seen": "2027-01-02T10:03:56",
    "missed": 0,
    "low": 450.0,
    "gone_alerted": ""
@@ -19,7 +19,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-08T20:26:57",
-   "last_seen": "2027-01-01T20:15:07",
+   "last_seen": "2027-01-02T10:03:56",
    "missed": 0,
    "low": 450.0,
    "gone_alerted": ""
@@ -31,7 +31,7 @@
    "gen": "7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-11-10T20:05:09",
-   "last_seen": "2027-01-01T20:15:07",
+   "last_seen": "2027-01-02T10:03:56",
    "missed": 0,
    "low": 430.0,
    "gone_alerted": ""
@@ -395,7 +395,7 @@
    "gen": "Silver 100 7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-25T10:00:01",
-   "last_seen": "2027-01-01T20:15:07",
+   "last_seen": "2027-01-02T10:03:56",
    "edition": "",
    "missed": 0,
    "low": 425.0,
@@ -447,7 +447,7 @@
    "gen": "Silver 100 7G",
    "source": "Facebook Marketplace",
    "first_seen": "2026-12-28T20:00:05",
-   "last_seen": "2027-01-01T20:15:07",
+   "last_seen": "2027-01-02T10:03:56",
    "edition": "",
    "missed": 0,
    "low": 445.0,
@@ -496,7 +496,7 @@
   "facebook": {
    "fails": 0,
    "count": 5,
-   "last_ok": "2027-01-01T20:15:07"
+   "last_ok": "2027-01-02T10:03:56"
   },
   "gumtree": {
    "fails": 0,
